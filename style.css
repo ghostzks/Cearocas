@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #0f9b0f 0%, #2a5298 100%);
+    color: #fff;
+}
+.banner {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-bottom: 4px solid #fff;
+}
+.profile {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    margin-top: -80px;
+    background: #fff;
+    object-fit: cover;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+}
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 24px;
+    text-align: center;
+}
+h1 {
+    font-size: 2.5rem;
+    margin: 24px 0 8px 0;
+}
+p {
+    font-size: 1.2rem;
+    margin-bottom: 24px;
+}
+.youtube-btn {
+    display: inline-block;
+    background: #1e7e34;
+    color: #fff;
+    font-weight: bold;
+    padding: 14px 32px;
+    border-radius: 32px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    transition: background 0.2s;
+}
+.youtube-btn:hover {
+    background: #155724;
+}
+.section {
+    background: rgba(255,255,255,0.08);
+    border-radius: 16px;
+    margin: 32px 0;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.project {
+    margin-bottom: 24px;
+}
+.project-title {
+    font-size: 1.4rem;
+    color: #0f9b0f;
+    margin-bottom: 8px;
+}
+.project-desc {
+    color: #fff;
+    font-size: 1rem;
+}
